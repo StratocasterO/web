@@ -39,7 +39,7 @@ h3 {
 }
 
 nav {
-	margin: 10px 0 120px 0;
+	margin: 10px 0 100px 0;
 	text-align: right;
 }
 
@@ -89,4 +89,64 @@ footer {
 	font-size: 14px;
 	color: #f4f4f4;
 	background: #204166;
+}
+
+.cards {
+	padding-top: 40px;
+	display: flex;
+	gap: 24px;
+	margin-top: 40px;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.card {
+	background: #f4f4f4;
+	padding: 20px;
+	display: block;
+	transition: background 0.2s;
+	border-radius: 8px;
+	border:#204166 solid 4px;	
+	width: 22%;
+	height: fit-content;
+}
+
+.card img {
+	height: 60%;
+	width: 100%;
+	margin-bottom: 16px;
+	object-fit: cover;
+	filter: grayscale(40%);
+}
+
+.card:hover {
+	background: #FFC454;
+	color: #222;
+}
+
+.card:hover img {
+	filter: grayscale(0%);
+	transition: filter 0.2s;
+}
+
+.card-title {
+	font-size: 20px;
+	margin-bottom: 10px;
+}
+
+.card-desc {
+	font-size: 14px;
+	opacity: 0.85;
+}
+
+.content {
+	/* min-height: 650px; */
+	padding: 20px;
+	text-align: right;
+}
+
+#pic {
+	float: right;
+	height: 600px;
+	margin-left: 40px;
 }
