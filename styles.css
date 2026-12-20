@@ -39,7 +39,7 @@ h3 {
 }
 
 nav {
-	margin: 10px 0 100px 0;
+	margin: 10px 0 50px 0;
 	text-align: right;
 }
 
@@ -139,14 +139,57 @@ footer {
 	opacity: 0.85;
 }
 
-.content {
-	/* min-height: 650px; */
+#content {
 	padding: 20px;
 	text-align: right;
+	line-height: 1.8;
+}
+
+#content p {
+	margin-bottom: 30px;
+}
+
+#content a {
+	color: #204166;
+}
+
+#content a:hover {
+	color: #f4f4f4;
+	background: #204166;
 }
 
 #pic {
 	float: right;
-	height: 600px;
+	height: 500px;
 	margin-left: 40px;
+}
+
+.project {
+	display: flex;
+	gap: 32px;
+	align-items: flex-start;
+	margin-bottom: 48px;
+	text-align: left;
+}
+
+.project.reverse {
+	flex-direction: row-reverse;
+	text-align: right;
+}
+
+.project iframe {
+	width: 480px;
+	height: 270px;
+	flex-shrink: 0;
+	border: none;
+}
+
+.project-info h2 {
+	margin: 0 0 12px 0;
+	font-weight: 400;
+}
+
+.project-info p {
+	margin: 0;
+	font-size: 15px;
 }
