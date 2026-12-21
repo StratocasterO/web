@@ -16,7 +16,7 @@ a {
 .page {
 	width: 1024px;
 	max-width: 100%;
-	min-height: 100vh;
+	min-height: 80vh;
 	margin: 0 auto;
 	padding: 0 2em;
 	background: #f4f4f4;
@@ -118,7 +118,7 @@ footer {
 	width: 100%;
 	margin-bottom: 1em;
 	object-fit: cover;
-	filter: grayscale(70%);
+	filter: grayscale(40%);
 }
 
 .card:hover {
@@ -197,6 +197,45 @@ footer {
 
 .project-info p {
 	margin: 0;
+}
+
+#cv {
+	display: flex;
+	justify-content: center;
+	align-items: stretch;
+}
+
+.line {
+	width: 0.4em;
+	background: #FFC454;
+	margin: 0 1.25em;
+}
+
+.cv-section {
+	width: 30%;
+	max-width: 30em;
+}
+
+.cv-section h4 {
+	margin: 1em 0 0 0;
+}
+
+.place {
+	font-variant: small-caps;	
+}
+
+.cv-section p {
+	margin: 0;
+	font-size: 0.875em;
+}	
+
+.cv-year {
+	font-size: 1.125em;
+	font-weight: 400;
+	background: #204166;
+	color: #f4f4f4;
+	display: inline-block;
+	padding: 0.25em 0.5em;
 }
 
 @media (max-width: 768px) {
