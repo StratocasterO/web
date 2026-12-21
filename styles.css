@@ -145,7 +145,7 @@ footer {
 #content {
 	padding: 1em;
 	text-align: right;
-	line-height: 1.8;
+	line-height: 1.6;
 }
 
 .left {
@@ -158,10 +158,11 @@ footer {
 
 #content p {
 	margin-bottom: 1.5em;
+	margin-top: 0;
 }
 
 #content a {
-	color: #204166;
+	color: #ffb52b;
 }
 
 #content a:hover {
@@ -171,7 +172,7 @@ footer {
 
 #pic {
 	float: right;
-	height: 31.25em;
+	height: 31em;
 	margin-left: 2.5em;
 }
 
@@ -202,7 +203,7 @@ footer {
 
 .project-info p {
 	margin: 0;
-	font-size: 0.95em;
+	font-size: 0.9em;
 }
 
 .entry {
@@ -212,7 +213,7 @@ footer {
 }
 
 .cv-section {
-	max-width: 60%;
+	max-width: 50%;
 	padding: 0 0 0 8%;
 	flex: 1 1 40%;
 }
@@ -222,7 +223,7 @@ footer {
 }
 
 .place {
-	font-variant: small-caps;	
+	/* font-variant: small-caps;	 */
 	font-style: italic;
 	font-size: 1em;
 }
@@ -230,7 +231,7 @@ footer {
 .cv-section p {
 	margin: 0;
 	padding-left: 1em;
-	font-size: 0.875em;
+	font-size: 0.9em;
 }	
 
 .cv-year {
@@ -254,10 +255,11 @@ footer {
 	display: flex;
 	align-items: stretch;
 	line-height: 1.2em;
+	padding: 1em;
 }
 
 .content a {
-	color: #204166;
+	color: #ffb52b;
 }
 
 .content a:hover {
@@ -337,6 +339,6 @@ footer {
 		float: none;
 		width: 80%;
 		height: auto;
-		margin: 0 auto 1.25em auto;
+		margin: 0 auto;
 	}
 }
