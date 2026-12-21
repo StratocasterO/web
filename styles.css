@@ -151,6 +151,10 @@ footer {
 	text-align: left;
 }
 
+.right {
+	text-align: right;
+}
+
 #content p {
 	margin-bottom: 1.875em;
 }
@@ -199,21 +203,16 @@ footer {
 	margin: 0;
 }
 
-#cv {
+#cv{
 	display: flex;
+	flex-wrap: wrap;
 	justify-content: center;
-	align-items: stretch;
-}
-
-.line {
-	width: 0.4em;
-	background: #FFC454;
-	margin: 0 1.25em;
 }
 
 .cv-section {
-	width: 30%;
-	max-width: 30em;
+	max-width: 40%;
+	padding: 1.2em;
+	flex: 1 1 40%;
 }
 
 .cv-section h4 {
@@ -226,7 +225,6 @@ footer {
 
 .cv-section p {
 	margin: 0;
-	font-size: 0.875em;
 }	
 
 .cv-year {
@@ -236,6 +234,23 @@ footer {
 	color: #f4f4f4;
 	display: inline-block;
 	padding: 0.25em 0.5em;
+}
+
+.content {
+	display: flex;
+	align-items: stretch;
+}
+
+.line {
+	width: 0.4em;
+	background: #FFC454;
+	flex-shrink: 0;
+	position: relative;
+	left: 50%
+}
+
+.inv {
+	opacity: 0;
 }
 
 @media (max-width: 768px) {
