@@ -8,7 +8,7 @@ function updateStripe() {
 	if (window.innerWidth <= 768) {
 		stripe.style.width = '100%';
 		stripe.style.left = '0';
-        stripe.style.top = (rect.bottom + window.scrollY - 27) + 'px';
+        stripe.style.top = (rect.bottom + window.scrollY - 28) + 'px';
 	} else {
         stripe.style.width = rect.right + 'px';
 		stripe.style.left = '0';

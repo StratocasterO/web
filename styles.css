@@ -97,7 +97,8 @@ footer {
 	padding-top: 2.5em;
 	display: flex;
 	gap: 1.5em;
-	margin-top: 2.5em;
+	margin-top: 1.5em;
+	margin-bottom: 3.5em;
 	justify-content: space-around;
 	align-items: center;
 }
@@ -142,7 +143,7 @@ footer {
 }
 
 #content {
-	padding: 1.25em;
+	padding: 1em;
 	text-align: right;
 	line-height: 1.8;
 }
@@ -156,7 +157,7 @@ footer {
 }
 
 #content p {
-	margin-bottom: 1.875em;
+	margin-bottom: 1.5em;
 }
 
 #content a {
@@ -178,7 +179,7 @@ footer {
 	display: flex;
 	gap: 2em;
 	align-items: flex-start;
-	margin-bottom: 3em;
+	margin-bottom: 2em;
 	text-align: left;
 }
 
@@ -195,50 +196,73 @@ footer {
 }
 
 .project-info h2 {
-	margin: 0 0 0.75em 0;
+	margin: -0.3em 0 0.75em 0;
 	font-weight: 400;
 }
 
 .project-info p {
 	margin: 0;
+	font-size: 0.95em;
 }
 
-#cv{
+.entry {
 	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
+	margin-bottom: 1.25em;
+	justify-content: flex-start;
 }
 
 .cv-section {
-	max-width: 40%;
-	padding: 1.2em;
+	max-width: 60%;
+	padding: 0 0 0 8%;
 	flex: 1 1 40%;
 }
 
 .cv-section h4 {
-	margin: 1em 0 0 0;
+	margin: 0;
 }
 
 .place {
 	font-variant: small-caps;	
+	font-style: italic;
+	font-size: 1em;
 }
 
 .cv-section p {
 	margin: 0;
+	padding-left: 1em;
+	font-size: 0.875em;
 }	
 
 .cv-year {
-	font-size: 1.125em;
-	font-weight: 400;
+	font-size: .9em;
 	background: #204166;
 	color: #f4f4f4;
 	display: inline-block;
-	padding: 0.25em 0.5em;
+	padding: 0.15em 0.35em;
+	margin: 0;
+	align-self: flex-start;
+
+}
+
+.year-cont{
+	width: 14%;
+	display: flex;
+	justify-content: flex-end;
 }
 
 .content {
 	display: flex;
 	align-items: stretch;
+	line-height: 1.2em;
+}
+
+.content a {
+	color: #204166;
+}
+
+.content a:hover {
+	color: #f4f4f4;
+	background: #204166;
 }
 
 .line {
@@ -246,11 +270,7 @@ footer {
 	background: #FFC454;
 	flex-shrink: 0;
 	position: relative;
-	left: 50%
-}
-
-.inv {
-	opacity: 0;
+	left: 18.5%
 }
 
 @media (max-width: 768px) {
@@ -263,7 +283,7 @@ footer {
 	}
 
 	h1 {
-		font-size: 1.4em;
+		font-size: 1.8em;
 		display: block;
 		text-align: center;
 	}
@@ -315,8 +335,8 @@ footer {
 
 	#pic {
 		float: none;
-		width: 100%;
+		width: 80%;
 		height: auto;
-		margin: 0 0 1.25em 0;
+		margin: 0 auto 1.25em auto;
 	}
 }
