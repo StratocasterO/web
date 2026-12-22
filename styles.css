@@ -290,6 +290,7 @@ footer {
 	left: 18.5%
 }
 
+/* per mòbil */
 @media (max-width: 768px) {
 	body {
 		margin-top: 1.5em;
@@ -364,5 +365,12 @@ footer {
 
 	.line {
 		width: 0.3em;
+	}
+}
+
+/* pantalles ultra wide */
+@media (min-width: 1920px) {
+	.page {
+		width: 60%;
 	}
 }
