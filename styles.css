@@ -178,9 +178,9 @@ footer {
 
 .project {
 	display: flex;
-	gap: 2em;
+	gap: 1em;
 	align-items: flex-start;
-	margin-bottom: 2em;
+	margin-bottom: 3em;
 	text-align: left;
 }
 
@@ -194,6 +194,21 @@ footer {
 	height: 16.875em;
 	flex-shrink: 0;
 	border: none;
+}
+
+.project .box {
+	width: 30em;
+	height: 16.875em;
+	flex-shrink: 0;
+	border: none;
+}
+
+.box img {
+	height: 90%;
+}
+
+.box video {
+	height: 90%;
 }
 
 .project-info h2 {
@@ -305,6 +320,7 @@ footer {
 	nav {
 		text-align: center;
 		margin-bottom: 2em;
+		margin-top: 3em;
 	}
 
 	nav a {
@@ -340,5 +356,13 @@ footer {
 		width: 80%;
 		height: auto;
 		margin: 0 auto;
+	}
+
+	.cv-section {
+		max-width: 80%;
+	}
+
+	.line {
+		width: 0.3em;
 	}
 }
